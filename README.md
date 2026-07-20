@@ -13,7 +13,7 @@
 - 🇸🇦 Worked in Saudi Arabia in high-level multicultural environments
 - 🚀 Currently honing my skills in **HTML, CSS, JavaScript, React, Node.js and SQL**
 - 🗣️ English level **B2**
-- 💼 Check out my portfolio: **[santiagospinelli.dev](https://tu-link-de-portfolio-aqui.com)**
+- 💼 Check out my portfolio: **[[santiagospinelli.dev](https://tu-link-de-portfolio-aqui.com)](https://portfolio-omega-self-xd4563ipzq.vercel.app/)**
 - 📫 Reach me at: **Spinelli.spi98@gmail.com**
 
 ---
@@ -48,19 +48,6 @@
 - ✅ **[Project Manager](https://github.com/SpinelliSantiago/project-manager-electron)** — Task manager with an installable Electron desktop version
 - 🎬 **[Movie Reviews](https://github.com/SpinelliSantiago/movie-reviews)** — React app with routing and API consumption
 - 📚 **[E-Commerce / Page & Lantern](https://github.com/SpinelliSantiago/bookstore-ecommerce)** — Responsive store with cart and localStorage
-
----
-
-### 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=SpinelliSantiago&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" width="48%"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=SpinelliSantiago&theme=tokyonight&hide_border=true" alt="GitHub streak" width="48%"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SpinelliSantiago&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" width="48%"/>
-</p>
 
 ---
 
