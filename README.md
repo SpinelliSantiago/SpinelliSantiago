@@ -8,12 +8,15 @@
 ---
 
 ### 👨‍💻 About me
+I come from the hospitality industry, with experience working in high-level international environments in Saudi Arabia. That journey gave me tools like adaptability, effective communication, and problem-solving under pressure, working closely with people from very different cultures.
+
+Today I'm steering my career toward web development, a field that has always sparked my curiosity and is now my main professional goal. I'm currently building my skills in HTML, CSS, JavaScript, React, Node.js, and SQL, and I'm looking to make the leap into working as a developer, bringing the discipline and adaptability I built through my previous experience.
 
 - 🌎 Argentine professional with background in international hospitality, now focused on **web development**
 - 🇸🇦 Worked in Saudi Arabia in high-level multicultural environments
 - 🚀 Currently honing my skills in **HTML, CSS, JavaScript, React, Node.js and SQL**
 - 🗣️ English level **B2**
-- 💼 Check out my portfolio: **[[santiagospinelli.dev](https://tu-link-de-portfolio-aqui.com)](https://portfolio-omega-self-xd4563ipzq.vercel.app/)**
+- 💼 Check out my portfolio: **(https://portfolio-omega-self-xd4563ipzq.vercel.app/)**
 - 📫 Reach me at: **Spinelli.spi98@gmail.com**
 
 ---
